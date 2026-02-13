@@ -2,13 +2,13 @@
     <div>
         <div class="title">Intro</div>
         <div class="intro">
-            J'ai commencer wow avec mon premier personnage 
-            il y a maintenant 17 ans de cela mon premier personages m'accompagnant dans toute mes avantures
-            sur ces 17 longues année depuis mon nombre de personnages c'est grendement augmenter et d'autre
-            sont venu s'ajouter à notre famille. Laisser moi donc vous présenter ma famille et mon premier
-            et plus vieux compagnon d'aventure Ysmahel mon premier personage tout jeu vidéo confondue. 
-            Malgrés les années j'ai gardé un maour particulier pour ma première race et facion 
-            La race appellé les elfes de sang où sin'dorei.
+            J'ai commencé WOW avec mon premier personnage 
+            il y a maintenant 17 ans de cela mon premier personage m'accompagnant dans toute mes aventures
+            sur ces 17 longues années. Depuis mon nombre de personnages a grandement augmenté et d'autres
+            sont venus s'ajouter à notre famille. Laissez moi donc vous présenter ma famille et mon premier
+            et plus vieux compagnon d'aventure Ysmahel mon premier personage tous jeux vidéo confondus. 
+            Malgrés les années j'ai gardé un amour particulier pour ma première race et facion 
+            La race appellée les elfes de sang où sin'dorei.
         </div>
         <div class="title">
             <div>
@@ -19,7 +19,7 @@
             </div>
         </div>
         <div class="title">
-            Lits des personages
+            Liste des personages
         </div>
 
         <!-- ta navbar (doit emit update:modelValue) -->
